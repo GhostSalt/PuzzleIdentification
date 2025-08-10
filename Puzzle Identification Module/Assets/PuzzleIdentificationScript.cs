@@ -288,6 +288,7 @@ public class PuzzleIdentificationScript : MonoBehaviour {
     {
         TwitchPlays = true;
         yield return null;
+		command = command.Replace('’', '\'');
         for (int i = 0; i < command.Length; i++)
         {
             if (KeyboardUpper.Contains(command[i]))
@@ -409,3 +410,4 @@ public class PuzzleIdentificationScript : MonoBehaviour {
         }
     }
 }
+
